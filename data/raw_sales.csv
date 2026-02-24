@@ -1,0 +1,26 @@
+order_id,order_date,product,category,region,quantity,unit_price
+ORD-001,01/05/2024,wireless mouse,Electronics,north,3,29.99
+ORD-002,01/08/2024,mechanical keyboard,Electronics,south,1,89.99
+ORD-003,01/12/2024,office chair,Furniture,east,2,249.99
+ORD-004,01/15/2024,usb-c hub,Electronics,west,5,34.99
+ORD-005,01/20/2024,standing desk,Furniture,north,1,399.99
+ORD-006,02/02/2024,wireless mouse,Electronics,east,4,29.99
+ORD-007,02/05/2024,notebook set,Stationery,south,10,8.99
+ORD-008,02/10/2024,laptop stand,Electronics,west,3,49.99
+ORD-009,02/14/2024,office chair,Furniture,north,1,249.99
+ORD-010,02/18/2024,pen organizer,Stationery,east,6,12.49
+ORD-011,03/01/2024,mechanical keyboard,Electronics,north,2,89.99
+ORD-012,03/05/2024,standing desk,Furniture,south,1,399.99
+ORD-013,03/09/2024,usb-c hub,Electronics,east,7,34.99
+ORD-014,03/15/2024,notebook set,Stationery,west,15,8.99
+ORD-015,03/20/2024,wireless mouse,Electronics,south,2,29.99
+ORD-016,03/25/2024,desk lamp,Lighting,north,4,39.99
+ORD-017,04/02/2024,desk lamp,Lighting,east,2,39.99
+ORD-018,04/08/2024,laptop stand,Electronics,south,5,49.99
+ORD-019,04/12/2024,,Electronics,west,3,19.99
+ORD-020,04/18/2024,pen organizer,Stationery,north,8,12.49
+ORD-021,05/01/2024,wireless mouse,Electronics,west,6,29.99
+ORD-022,05/05/2024,office chair,Furniture,south,2,249.99
+ORD-023,05/10/2024,usb-c hub,Electronics,north,4,34.99
+ORD-024,05/15/2024,desk lamp,Lighting,west,3,39.99
+ORD-025,05/20/2024,mechanical keyboard,Electronics,east,1,89.99
